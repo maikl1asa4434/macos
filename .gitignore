@@ -1,0 +1,39 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+screenshot_*.png
+
+# User settings
+*.xcuserstate
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.pbxuser
+
+# Build products
+build/
+*.app
+*.dSYM.zip
+*.dSYM
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# API keys (security)
+secrets.swift
+config.plist
